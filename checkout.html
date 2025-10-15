@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweets | checkout</title>
+
+
+
+     <link rel="icon" href="images/brand2-preview .png">
+
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/master.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css">
+
+
+</head>
+
+<body>
+    <!-- start header  -->
+
+    <header>
+        <div class="top-header d-flex align-items-center py-1 ">
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="col-6 col-md-2 mt-0 col-md-4">
+                        <a href="">
+                            <img width="175" src="images/slogo-removebg-preview.png" alt="logo">
+                        </a>
+                    </div>
+
+                    <div class="col-6 col-md-2 mt-1 col-md-4">
+                        <input type="text" class="form-control" placeholder="اكتب  المنتج الذي تبحث عنه">
+                    </div>
+
+
+                    <div class="col-md-4 left-header d-flex align-items-center justify-content-end d-none d-lg-flex">
+
+                        <a data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">
+
+                            <span>السلة</span>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </a>
+
+                        <a data-bs-toggle="offcanvas" href="#login" role="button" aria-controls="offcanvasExample">
+
+                            <span>تسجيل دخول</span>
+                            <i class="fa-solid fa-user"></i>
+                        </a>
+
+                        <a href="">
+
+                            <span>المفضلة</span>
+                            <i class="fa-solid fa-heart"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+        <div class="bottom-header  ">
+
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container ">
+                    <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+
+                    <div>
+
+
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#login">
+                            <i class="fa-solid fa-user"></i>
+                        </button>
+
+                    </div>
+
+
+
+
+                    <div class="collapse navbar-collapse " id="navbarSupportedContent">
+                        <ul class="navbar-nav cen-header me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+
+                                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+                            </li>
+
+                            <li class="nav-item">
+
+                                <a class="nav-link" href="catigory.html">عروض خاصة</a>
+                            </li>
+                            <li class="nav-item">
+
+                                <a class="nav-link" href="catigory.html">من نحن </a>
+                            </li>
+                            <li class="nav-item">
+
+                                <a class="nav-link" href="catigory.html">اتصل بنا </a>
+                            </li>
+                            <li class="nav-item">
+
+                                <a class="nav-link" href="catigory.html">اشتري من المحل </a>
+                            </li>
+
+
+
+                    </div>
+
+                    <div class="king mt-2 fs-3 d-flex align-items-center">
+                        <p>حلويات عربية فاخرة</p>
+                    </div>
+
+                </div>
+            </nav>
+        </div>
+
+    </header>
+    <!-- end  header  -->
+
+
+
+
+
+
+
+    <!-- start banner  -->
+    <section class="banner">
+        <h1 class="category-title "> اتمام الطلب </h1>
+    </section>
+    <!-- end banner  -->
+
+
+    <section class=" mt-5">
+       
+
+        <div class="container">
+            <div class="row">
+
+
+
+                 <div class="col-12 col-md-6 ">
+
+                 <div class="user-info">
+
+                    <h4 class="cart-pro-title my-5">معلومات الشحن</h4>
+
+                    <div>
+                        <label for="" class="form-label"> الاسم :</label>
+                        <input type=" text" class="form-control" placeholder="الرجاء ادخال الاسم ">
+                    </div>
+                    <div class="mt-3">
+
+                        <div class="mt-3">
+                            <label for="" class="form-label"> الايميل :</label>
+                            <input type=" email" class="form-control" placeholder="الرجاء ادخال البريد ">
+                        </div>
+
+                        <div class="mt-3">
+                            <label for="" class="form-label"> رقم الهاتف :</label>
+                            <input type=" tel" id="phone" class="form-control" placeholder="الرجاء ادخال رقم الهاتف  ">
+                        </div>
+
+
+                        <div class="mt-3">
+                            <label for="" class="form-label"> اسم الدولة :</label>
+                            <select class="form-select">
+                                <option selected disabled>الرجاء اختيار الدولة :</option>
+                                <option value="syria">سوريا </option>
+                                <option value="turkey"> تركيا </option>
+                                <option value="turkey"> تركيا </option>
+                                <option value="turkey"> تركيا </option>
+                            </select>
+                        </div>
+
+                        <div class="mt-3">
+                            <label for="" class="form-label"> اسم المدينة :</label>
+                            <select class="form-select">
+                                <option selected disabled>الرجاء اختيار المدينة :</option>
+                                <option value="syria">سوريا </option>
+                                <option value="turkey"> تركيا </option>
+                                <option value="turkey"> تركيا </option>
+                                <option value="turkey"> تركيا </option>
+                            </select>
+                        </div>
+
+
+                        <div class="mt-3">
+                            <label for="" class="form-label">  تقاصبل السكن  :</label>
+                            <input type=" text" id="phone" class="form-control" placeholder="الرجاء ادخال العنوان بالكامل    ">
+                        </div>
+
+
+                        <div class="mt-3">
+                            <label for="" class="form-label"> ملاجظات حول الشحن :</label>
+
+                            <textarea name="" id="" class="form-control" rows="5"></textarea>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+            </div>
+
+            
+                <div class="col-12 col-md-6">
+
+
+                  <div class="row row-cols-1 row-min-card m-1">
+
+                   
+                   
+                   
+                   
+                   
+                    <div class="col mini-cart d-flex justify-content-between align-items-center px-3 ">
+
+                        <p class="cart-pro-title" >    اسم المنتج </p>
+
+
+                        <p class="cart-pro-title">السعر</p>
+
+
+
+                        <p class="cart-pro-title">الكمية  </p>
+
+
+                        <p class="cart-pro-title">الاجمالي </p>
+
+                    </div>
+
+
+                    <div class="col mini-cart d-flex justify-content-between align-items-center px-3 ">
+
+                        <div class="d-flex flex-column flex-md-row align-items-center gap-2 ">
+
+                            <img class="img-fluid  " width="60px" src="images/kona10.jpg" alt="">
+    
+                            <p> نابلسية خشنة </p>
+
+                        </div>
+
+                        <p>112 $</p>
+
+                        <div class="btn-group btns-quantity-mini">
+
+
+                            <button type="button" class="btn">-</button>
+                            <button type="button" class="btn">1 kg</button>
+                            <button type="button" class="btn">+</button>
+
+                        </div>
+
+                        <p>250$</p>
+
+                    </div>
+                    <div class="col mini-cart d-flex justify-content-between align-items-center px-3 ">
+
+                        <div class="d-flex flex-column flex-md-row align-items-center gap-2 ">
+
+                            <img class="img-fluid  " width="60px" src="images/kona10.jpg" alt="">
+    
+                            <p> نابلسية خشنة </p>
+
+                        </div>
+
+                        <p>112 $</p>
+
+                        <div class="btn-group btns-quantity-mini">
+
+
+                            <button type="button" class="btn">-</button>
+                            <button type="button" class="btn">1 kg</button>
+                            <button type="button" class="btn">+</button>
+
+                        </div>
+
+                        <p>250$</p>
+
+                    </div>
+                    <div class="col mini-cart d-flex justify-content-between align-items-center px-3 ">
+
+                        <div class="d-flex flex-column flex-md-row align-items-center gap-2 ">
+
+                            <img class="img-fluid  " width="60px" src="images/kona10.jpg" alt="">
+    
+                            <p> نابلسية خشنة </p>
+
+                        </div>
+
+                        <p>112 $</p>
+
+                        <div class="btn-group btns-quantity-mini">
+
+
+                            <button type="button" class="btn">-</button>
+                            <button type="button" class="btn">1 kg</button>
+                            <button type="button" class="btn">+</button>
+
+                        </div>
+
+                        <p>250$</p>
+
+                    </div>
+
+                
+                </div>
+
+               
+               
+                <div class="d-flex justify-content-between">
+
+
+                    <div class="copon d-flex mt-3 gap-3">
+ 
+                     <input type="text" class="form-control w-50">
+                     <button class="btn btn-primary m-1">كوبون الخصم </button>
+ 
+                     </div>
+
+ 
+                    <div class="d-flex total-price align-items-center">
+ 
+                    
+                        الاجمالي:2200$
+ 
+                     </div>
+
+
+                </div>
+
+
+                <div class="payments mt-5">
+
+                    <div class="">
+                        <input type="radio" name="payment" id="">
+                        <label for="" class="form-label">الدفع باستخدام ال بيبال  </label>
+                    </div>
+                    <div class="">
+                        <input type="radio" name="payment" id="">
+                        <label for="" class="form-label">الدفع باستخدام ال  فيزا كارد   </label>
+                    </div>
+                    <div class="">
+                        <input type="radio" name="payment" id="">
+                        <label for="" class="form-label">الدفع باستخدام  حوالة بنكية مباشرة    </label>
+                    </div>
+
+                    <div class="master-card mt-3">
+
+                        <h4 class="cart-pro-title">يمكنكم الدفع بشكل امن عن طريق الفيزا كارد </h4>
+                        <div class="position-relative">
+                            <label for="" class="form-label" >  رقم البطاقة :</label>
+                            <input type="text" class="form-control">
+                            <img class="position-absolute" src="images/payments.png" alt="">
+                        </div>
+
+                        <div class="d-flex mt-3 gap-3">
+
+                            <div class="w-100">
+                             <label for="" class="form-label" >  تاريخ الانتهاء   :</label>
+                            <input type="text" class="form-control" placeholder="سنة /شهر ">
+
+                           </div>
+
+                           <div class="w-100">
+                             <label for="" class="form-label" >   رمز الامان  :</label>
+                            <input type="text" class="form-control" placeholder="CVC">
+
+                           </div>
+
+                        </div>
+
+                        <button class="btn btn-danger mt-2 w-100">اتمام الطلب </button>
+            
+                    </div>
+
+                </div>
+
+
+                    
+
+                </div>
+
+
+            </div>
+        </div>
+
+           
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- start footer  -->
+
+    <footer>
+        <div class="container-fluid">
+            <div class="row row-col-1 row-cols-md-2 row-cols-lg-4">
+
+
+                <div class="col f1 mb-2">
+
+                    <img class="w-75" src="images/brand2.jpg" alt="logo">
+
+                    <p class="text-white">متجرنا مهتم بالجودة والمواد الخام الاولية النوع الول من اجود انواع الفستق
+                        الحلبي والسمن الحيواني ايضا </p>
+
+                    <ul class="navbar-nav text-white">
+                        <li><i class="fa-solid fa-location-dot"></i>سوريا - حلب </li>
+                        <li><i class="fa-solid fa-phone"></i> 009630945510024</li>
+                        <li><i class="fa-solid fa-envelope"></i> bakridiab@hotmail.com</li>
+                    </ul>
+
+
+                </div>
+
+                <div class="col f2 mb-2">
+                    <h3>اهم الروابط </h3>
+                    <ul class="navbar-nav">
+                        <li><a href="">الرئيسية</a></li>
+                        <li><a href="">من نحن </a></li>
+                        <li><a href="">اتصل بنا</a></li>
+                        <li><a href="">العروضات</a></li>
+                    </ul>
+                </div>
+
+                <div class="col f3 mb-2">
+                    <h3> التصنيفات </h3>
+                    <ul class="navbar-nav">
+                        <li><a href="">بقلاوات </a></li>
+                        <li> <a href="">كنافات</a> </li>
+                        <li> <a href="">حلو عربي مشكل </a></li>
+                        <li><a href="">معجنات </a></li>
+                        <li><a href=""> زلابية </a></li>
+                        <li><a href=""> شعيبيات </a></li>
+                        <li><a href=""> مامونية </a></li>
+                    </ul>
+                </div>
+
+                <div class="col f4 mb-2">
+                    <h3>النشرة البريدية</h3>
+                    <p>متجرنا مهتم بالجودة النكهة المميزة ونسعى الى كل ما هو جديد وما يهم زبائننا الكرام </p>
+
+
+                    <form action="">
+                        <input type="text" placeholder="الرجاء ادخال البريد" class="form-control mb-3">
+                        <button class="btn btn-danger w-100">اشتراك</button>
+                    </form>
+
+                </div>
+
+
+
+
+
+
+            </div>
+
+
+            <div class="row row-cols-1 row-cols-md-2 mt-3 ">
+
+                <div class="col">
+                    <img src="images/payments.png" alt="">
+                </div>
+
+                <div class="col d-flex justify-content-end ">
+                    <p class="text-white text-center">متجر دياب &copy;جميع الحفوف محفوظة </p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+    </footer>
+
+    <!-- end  footer  -->
+
+
+
+
+
+    <!-- login -->
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="login" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasExampleLabel">تسجيل دخول </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+
+            <div class="mini-login">
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">اسم المستخدم او البريد </label>
+                        <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">كلمة المرور</label>
+                        <input type="password" class="form-control" id="password">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">تذكرني بياناتي </label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">تسجيل الدخول</button>
+                </form>
+
+
+                <div class="alert alert-danger my-3 text-center">
+                    <a href="">انقر هنا في حال نسيت كلمة المرور</a>
+                </div>
+
+                <hr>
+
+                <div class="text-center mt-5">
+                    <i class="fa-regular fa-user fa-4x"></i>
+                    <p>لا يوجد لديك حساب ؟</p>
+                    <a href="" class="btn btn-danger w-100 text-white"> انسشاء حساب جديد</a>
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+
+    <!-- cart  -->
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cart" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasExampleLabel">سلة المشتريات</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+
+        </div>
+
+        <div class="offcanvas-body">
+
+            <div class="row row-cols-1 row-min-card m-1">
+                <div class="col mini-cart d-flex justify-content-between align-items-center">
+
+                    <img class="img-fluid w-25" src="images/kona10.jpg" alt="">
+
+                    <p> نابلسية خشنة </p>
+
+
+                    <div class="btn-group btns-quantity-mini">
+
+
+                        <button type="button" class="btn">-</button>
+                        <button type="button" class="btn">1 kg</button>
+                        <button type="button" class="btn">+</button>
+
+                    </div>
+                </div>
+
+                <div class="col mini-cart d-flex justify-content-between align-items-center">
+
+                    <img class="img-fluid w-25" src="images/moshakal.png" alt="">
+
+                    <p> حلو عربي مشكل </p>
+
+
+                    <div class="btn-group btns-quantity-mini">
+
+
+                        <button type="button" class="btn">-</button>
+                        <button type="button" class="btn">1kg</button>
+                        <button type="button" class="btn">+</button>
+
+                    </div>
+                </div>
+
+                <div class="col mini-cart d-flex justify-content-between align-items-center">
+
+                    <img class="img-fluid w-25" src="images/nawashef-tamer.png" alt="">
+
+                    <p> قراص تمر </p>
+
+
+                    <div class="btn-group btns-quantity-mini">
+
+
+                        <button type="button" class="btn">-</button>
+                        <button type="button" class="btn">1kg</button>
+                        <button type="button" class="btn">+</button>
+
+                    </div>
+                </div>
+
+
+
+            </div>
+
+            <div class=" d-flex flex-column gap-3">
+                <p class="alert alert-danger p-3 my-3 text-center ">مجموع المنتجات 267.50$ فقط لاغير</p>
+
+                <button class="btn btn-primary">عرض السلة</button>
+                <button class="btn btn-danger">اتمام الطلب</button>
+
+            </div>
+
+
+
+
+
+        </div>
+
+    </div>
+
+
+
+
+    <!-- start filter  -->
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="filter" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasExampleLabel">الفلترة </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+
+        </div>
+
+        <div class="offcanvas-body">
+
+
+
+            <div class="filter-section sticky-lg-top">
+
+                <h4 class="filter-title">فلترة بالبحث</h4>
+
+                <input type="text" class="form-control" placeholder="اكتب نوع الحلويات الذي تبحث عنه">
+
+                <select name="" id="" class="form-select mt-3">
+
+                    <option value="">تاج الملك</option>
+                    <option value="">هريسة الباشا </option>
+                    <option value="">حلاوة الجبن</option>
+                    <option value="">مبرومة</option>
+                    <option value="">بقلاوة</option>
+                    <option value="">كنافات</option>
+                </select>
+
+                <hr>
+
+                <h4 class="filter-title">فلترة بنوع الحلويات</h4>
+
+                <div class="filter-radio d-flex flex-column gap-2">
+
+                    <div>
+
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">سوار الست</label>
+                    </div>
+                    <div>
+
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">سوار الست</label>
+                    </div>
+                    <div>
+
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">سوار الست</label>
+                    </div>
+                    <div>
+
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">سوار الست</label>
+                    </div>
+                    <div>
+
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">سوار الست</label>
+                    </div>
+                    <div>
+
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">سوار الست</label>
+                    </div>
+
+                </div>
+
+
+
+
+                <h4 class="filter-title mt-3">فلترة بنوع المعجنات</h4>
+
+                <div class="filter-radio d-flex flex-column gap-2">
+
+                    <div>
+
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">سوار الست</label>
+                    </div>
+                    <div>
+
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">سوار الست</label>
+                    </div>
+                    <div>
+
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">سوار الست</label>
+                    </div>
+                    <div>
+
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">سوار الست</label>
+                    </div>
+                    <div>
+
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">سوار الست</label>
+                    </div>
+                    <div>
+
+                        <input name="category" type="radio" class="form-check-input">
+                        <label for="" class="form-label">سوار الست</label>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+
+        </div>
+
+    </div>
+
+
+    <!-- end filter  -->
+
+
+
+
+
+     <!-- intl-tel-input JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js"></script>
+    <script>
+        const input = document.querySelector("#phone");
+        window.intlTelInput(input, {
+            initialCountry: "auto",
+            geoIpLookup: function(callback) {
+                fetch('https://ipinfo.io/json?token=<YOUR_TOKEN>', { headers: { 'Accept': 'application/json' }})
+                    .then((resp) => resp.json())
+                    .then((resp) => { callback(resp.country); })
+                    .catch(() => { callback('us'); });
+            },
+            utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+            // تفعيل خيار البحث
+            allowDropdown: true,
+            autoHideDialCode: true,
+            autoPlaceholder: "polite",
+            dropdownContainer: document.body,
+            excludeCountries: ["us"],
+            formatOnDisplay: true,
+            hiddenInput: "full_number",
+            nationalMode: true,
+            separateDialCode: true,
+            preferredCountries: ['us', 'gb', 'ca'],
+            customContainer: "intl-tel-input separate-dial-code",
+            separateDialCode: true,
+            initialCountry: "auto",
+            excludeCountries: ["af", "al"],
+            geoIpLookup: function(callback) {
+                fetch("https://ipinfo.io", {
+                    headers: { "Accept": "application/json" }
+                }).then((resp) => resp.json()).then((resp) => {
+                    const countryCode = (resp && resp.country) ? resp.country : "us";
+                    callback(countryCode);
+                });
+            },
+            utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+            // إضافة البحث
+            placeholderNumberType: "MOBILE",
+            separateDialCode: true
+        });
+    </script>
+
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <script src="JS/bootstrap.js"></script>
+    <script src="JS/script.js"></script>
+
+
+</body>
+
+</html>
